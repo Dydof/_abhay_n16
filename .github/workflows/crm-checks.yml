@@ -1,0 +1,31 @@
+name: CRM frontend checks
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "projects/sales-crm/**"
+      - ".github/workflows/crm-checks.yml"
+  pull_request:
+    paths:
+      - "projects/sales-crm/**"
+      - ".github/workflows/crm-checks.yml"
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check JavaScript syntax
+        run: node --check projects/sales-crm/app.js
+      - name: Verify project entry files
+        run: |
+          test -s projects/sales-crm/index.html
+          test -s projects/sales-crm/styles.css
+          test -s projects/sales-crm/app.js
+          test -s projects/sales-crm/README.md
