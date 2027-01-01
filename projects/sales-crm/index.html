@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b1220" />
+  <meta name="description" content="A responsive sales CRM for managing leads, contacts, deals, tasks and pipeline performance." />
+  <title>Orbit CRM — Sales Workspace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#"><span class="brand-mark">O</span><span>orbit<span class="brand-light">crm</span></span></a>
+      <div class="workspace"><span class="workspace-avatar">A</span><span><b>Abhay's workspace</b><small>Free plan</small></span><span class="chevron">⌄</span></div>
+      <p class="nav-label">WORKSPACE</p>
+      <nav class="nav">
+        <button class="nav-item active" data-view="dashboard"><span>▦</span>Overview</button>
+        <button class="nav-item" data-view="leads"><span>◎</span>Leads <i id="leadNavCount">0</i></button>
+        <button class="nav-item" data-view="contacts"><span>♙</span>Contacts</button>
+        <button class="nav-item" data-view="deals"><span>◇</span>Deals</button>
+        <button class="nav-item" data-view="tasks"><span>☷</span>Tasks</button>
+      </nav>
+      <p class="nav-label">INSIGHTS</p>
+      <nav class="nav"><button class="nav-item" data-view="reports"><span>▥</span>Reports</button></nav>
+      <div class="sidebar-bottom"><div class="help-card"><span class="help-icon">✦</span><b>Make every<br>connection count.</b><p>Keep your pipeline moving with a clear view of what's next.</p></div><button class="profile"><span class="profile-avatar">AN</span><span><b>Abhay Nadagaddi</b><small>Administrator</small></span><span class="chevron">•••</span></button></div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar"><div class="crumb">Workspace <span>/</span> <b id="crumbTitle">Overview</b></div><div class="top-actions"><label class="search"><span>⌕</span><input id="globalSearch" placeholder="Search anything..." /><kbd>⌘ K</kbd></label><button class="icon-btn" title="Notifications">♧<em></em></button><span class="top-avatar">AN</span></div></header>
+      <section class="page">
+        <div class="page-heading"><div><p class="eyebrow" id="dateLabel">YOUR SALES, IN ONE PLACE</p><h1 id="pageTitle">Good morning, Abhay <span>✦</span></h1><p class="muted" id="pageSubtitle">Here's what's happening with your sales pipeline today.</p></div><button class="primary-btn" id="quickAdd">＋ <span id="quickAddLabel">Add lead</span></button></div>
+        <section id="viewRoot"></section>
+        <footer>Orbit CRM <span>·</span> Built for better customer relationships</footer>
+      </section>
+    </main>
+  </div>
+  <dialog id="recordDialog"><form method="dialog" id="recordForm"><div class="dialog-head"><div><p class="eyebrow">WORKSPACE RECORD</p><h2 id="dialogTitle">Add lead</h2></div><button class="close-btn" value="cancel" aria-label="Close">×</button></div><div id="formFields"></div><div class="dialog-actions"><button class="secondary-btn" value="cancel">Cancel</button><button class="primary-btn" id="saveRecord" value="default">Save record</button></div></form></dialog>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="./app.js"></script>
+</body>
+</html>
