@@ -121,3 +121,14 @@ A personal website presenting my introduction, technology stack, learning intere
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:7C3AED,100:0F172A&height=140&section=footer" width="100%" alt="Decorative footer" />
 
 </div>
+
+
+---
+
+## 🚀 Featured Project — Orbit CRM
+
+A responsive Sales CRM workspace built with HTML, CSS and JavaScript. Manage leads, contacts, deals, tasks and pipeline reports from one dashboard.
+
+- **Project:** [Open Orbit CRM source](./projects/sales-crm/)
+- **Features:** Lead and contact management, deal pipeline, task tracking, reports and browser-based data persistence.
+- **Run:** Open `projects/sales-crm/index.html` in a browser. See the [project README](./projects/sales-crm/README.md) for details.
